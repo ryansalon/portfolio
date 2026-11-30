@@ -383,7 +383,8 @@ button {
   font-size: 16px;
   line-height: 1.66;
   color: var(--ink-muted);
-  text-wrap: pretty;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .sec-head-row {
@@ -580,7 +581,8 @@ button {
   font-size: 16.5px;
   line-height: 1.7;
   color: var(--ink-secondary);
-  text-wrap: pretty;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .hero-meta-row {
@@ -827,7 +829,8 @@ button {
   font-size: 14.5px;
   line-height: 1.66;
   color: var(--ink-secondary);
-  text-wrap: pretty;
+  text-align: justify;
+  hyphens: auto;
   flex: 1;
 }
 
@@ -957,7 +960,8 @@ button {
   font-size: 16px;
   line-height: 1.74;
   color: var(--ink-secondary);
-  text-wrap: pretty;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .prose p:first-child { color: var(--ink); }
@@ -1000,7 +1004,8 @@ button {
   font-size: 13.5px;
   line-height: 1.55;
   color: var(--ink-muted);
-  text-wrap: pretty;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .stack-table {
@@ -1068,7 +1073,8 @@ button {
   font-size: 16px;
   line-height: 1.66;
   color: var(--ink-secondary);
-  text-wrap: pretty;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .contact-actions {
@@ -1186,7 +1192,8 @@ button {
   font-size: 15.5px;
   line-height: 1.7;
   color: var(--ink-secondary);
-  text-wrap: pretty;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .comp-stats {
@@ -1413,7 +1420,8 @@ button {
   font-size: 17px;
   line-height: 1.72;
   color: var(--ink-secondary);
-  text-wrap: pretty;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .why-pillars {
@@ -1449,7 +1457,8 @@ button {
   font-size: 15.5px;
   line-height: 1.72;
   color: var(--ink-secondary);
-  text-wrap: pretty;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .why-pillar-proof {
@@ -1523,7 +1532,8 @@ button {
   font-size: 15.5px;
   line-height: 1.66;
   color: var(--ink-secondary);
-  text-wrap: pretty;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .why-cta-links {

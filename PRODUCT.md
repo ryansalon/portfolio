@@ -46,7 +46,7 @@ Visitors scan the portfolio on laptops and mobile phones during workdays or even
   3. Payroll Management System (`public/assets/payroll-management.jpg`) — LGU-Mahinog CodeIgniter/PHP/MySQL payroll platform.
   4. Camiguin Tourism (`public/assets/camiguin-tourism.webp`) — Next.js + Leaflet interactive island map guide.
   5. Pacudan Bakeshop (`public/assets/pacudan-bakeshop.jpg`) — Local e-commerce storefront.
-  6. Voting System (`public/assets/voting-system.webp`) — PHP + MySQL ballot casting & tallying system.
+  6. CPSC Electronic Voting System (`public/assets/voting-system.jpg`) — Enhanced Laravel, PHP & MySQL CSG election platform with verified student accounts, step-by-step ballots, and anonymous 12-character receipts.
 - **6 Verified Competitions, Exhibitions & Awards:**
   1. Outstanding Youth Innovators Award — Presented to Internix by DICT Camiguin Provincial Officer Engr. James Kevin M. Sagocsoc (June 25, 2026 at CPSC; `public/assets/awards/outstanding-youth-innovators.jpg`).
   2. Annual Reverse Pitching — Champion (1st / 9 Teams, CTRL+Ventures, eGABAY pitch; 6 photos in `public/assets/reverse-pitching/`).
