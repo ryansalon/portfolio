@@ -13,7 +13,7 @@ const stackGroups = [
   },
   {
     label: 'Backend',
-    items: ['PHP', 'CodeIgniter', 'Node.js', 'MySQL', 'IoT Web Integration'],
+    items: ['Laravel', 'PHP', 'CodeIgniter', 'Node.js', 'MySQL', 'IoT Web Integration'],
   },
   {
     label: 'Tools',

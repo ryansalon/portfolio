@@ -145,19 +145,20 @@ export const projects: ProjectItem[] = [
   },
   {
     id: 'voting-system',
-    title: 'Voting System',
+    title: 'CPSC Electronic Voting System',
     category: 'web',
     categoryLabel: 'Campus Elections',
     role: 'Web Developer',
-    tags: ['PHP', 'MySQL', 'HTML', 'CSS'],
-    image: '/assets/voting-system.webp',
-    alt: 'Screenshot of the PHP and MySQL Voting System interface',
+    tags: ['Laravel', 'PHP', 'MySQL'],
+    image: '/assets/voting-system.jpg',
+    alt: 'Screenshot of the enhanced Camiguin Polytechnic State College Central Student Government Electronic Voting System',
     description:
-      'A browser-based voting system built on PHP and MySQL for casting ballots and tallying campus election results cleanly.',
+      'Enhanced online election system for the Camiguin Polytechnic State College Central Student Government, featuring Registrar-verified student accounts, step-by-step campus and institute ballots, live polling status, and anonymous 12-character confirmation receipts.',
     highlights: [
-      'Structured ballot casting flow backed by relational MySQL tables to prevent duplicate votes.',
-      'Automated result tallying view for administrators to review election counts immediately.',
+      'Student account verification using Registrar-issued Student IDs and institute/term eligibility before polls open.',
+      'Guided one-position-at-a-time ballot flow across campus-wide and institute races with full selection & abstention review.',
+      'Issues a 12-character anonymous confirmation receipt without storing Student IDs alongside candidate choices.',
     ],
-    deploymentNote: 'Academic PHP & MySQL system — code walkthrough available upon request.',
+    deploymentNote: 'Enhanced Laravel, PHP & MySQL campus election system — walkthrough available upon request.',
   },
 ]

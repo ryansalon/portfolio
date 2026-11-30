@@ -24,8 +24,8 @@ const pillars = [
   {
     label: 'Technical Range',
     title: 'Practical foundation across frontend, backend, and databases',
-    body: 'I work comfortably with React, Next.js, TypeScript, Tailwind CSS, and JavaScript on the frontend, and PHP, CodeIgniter, Node.js, and MySQL on the backend — plus integrating web dashboards with IoT hardware. If your team uses a different framework or workflow, I am willing to read the docs, ask smart questions, and ramp up quickly.',
-    proof: 'React · Next.js · TypeScript · PHP · CodeIgniter · Node.js · MySQL',
+    body: 'I work comfortably with React, Next.js, TypeScript, Tailwind CSS, and JavaScript on the frontend, and Laravel, PHP, CodeIgniter, Node.js, and MySQL on the backend — plus integrating web dashboards with IoT hardware. If your team uses a different framework or workflow, I am willing to read the docs, ask smart questions, and ramp up quickly.',
+    proof: 'React · Next.js · TypeScript · Laravel · PHP · CodeIgniter · Node.js · MySQL',
   },
   {
     label: 'Work Ethic',
@@ -37,7 +37,7 @@ const pillars = [
 
 const earlyContributions = [
   'Build clean, responsive UI screens and reusable components in React, Next.js, or Tailwind CSS.',
-  'Implement CRUD modules, form validation, authentication flows, and MySQL queries in PHP, CodeIgniter, or Node.js.',
+  'Implement CRUD modules, form validation, authentication flows, and MySQL queries in Laravel, PHP, CodeIgniter, or Node.js.',
   'Track down layout bugs, mobile responsiveness issues, and accessibility gaps across existing pages.',
   'Turn wireframes or stakeholder notes into working prototypes fast so teams can test ideas early.',
 ]
